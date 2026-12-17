@@ -17,6 +17,9 @@ presplash.filename = %(source.dir)s/presplash.png
 android.presplash_color = #0A1F47
 
 android.api = 33
+android.minapi = 21
+android.ndk = 25b
+p4a.branch = v2024.01.21
 android.archs = arm64-v8a, armeabi-v7a
 android.accept_sdk_license = True
 android.release_artifact = apk

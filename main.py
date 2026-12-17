@@ -114,7 +114,7 @@ class Game(Widget):
                     a, v = random.uniform(0, 6.28), random.uniform(3, 14)
                     self.sparks.append([gx, gy, v * math.cos(a), v * math.sin(a), 1])
                 if len(self.done) == len(LANDS):
-                    self.state = "won", 0
+                    self.state, self.t = "won", 0
                 return 
         self.play("splash")
         self.say("Splash! That gift fell in the sea")
@@ -150,7 +150,7 @@ class Game(Widget):
                 if self.gift[2] >= .8:
                     self.land()
             if self.left <= 0 and self.state == "play":
-                self.left, self.state = 0, "lost", 0
+                self.left, self.state, self.t = 0, "lost", 0
                 self.play("lose")
         self.draw()
         
